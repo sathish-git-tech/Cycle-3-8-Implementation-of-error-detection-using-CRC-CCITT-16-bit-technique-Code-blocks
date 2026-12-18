@@ -1,4 +1,7 @@
 # 8 Implementation of error detection using CRC CCITT [16 bit] technique
+## Name:SATHISH S
+## Reg No:212223063006
+
 
 # CRC-16 Bit Error Detection 
 
@@ -75,12 +78,14 @@ void main() {
 
 
 }
+```
 
 ## 💻 OUTPUT
 
-<img width="724" height="331" alt="image" src="https://github.com/user-attachments/assets/1f5d9e2b-ad28-4b27-8d96-a50fc26f9752" />
 
+<img width="1896" height="922" alt="Screenshot 2026-12-08 092008" src="https://github.com/user-attachments/assets/eacb6ac3-e1b0-4ee1-bd42-95825d7864cf" />
 
-
+# RESULT:
+Thus the error detection using CRC-CCITT[16 bit] technique is implemented and the output is obtained and verified successfully.
 
 
